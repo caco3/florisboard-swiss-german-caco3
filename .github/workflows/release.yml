@@ -1,0 +1,29 @@
+name: Build and release
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON
+        run: find keyboard theme -name '*.json' -print0 | xargs -0 -n1 python3 -m json.tool > /dev/null
+      - name: Build .flex files
+        run: ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flex
+          path: dist/*.flex
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.flex --title "$GITHUB_REF_NAME" --generate-notes

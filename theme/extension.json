@@ -1,0 +1,15 @@
+{
+  "$": "ime.extension.theme",
+  "meta": {
+    "id": "io.github.caco3.themes",
+    "version": "1.0.0",
+    "title": "CaCO3 themes",
+    "description": "Floris Day/Night with blue Shift, Backspace, ?123 and emoji keys.",
+    "maintainers": [ "caco3" ],
+    "license": "apache-2.0"
+  },
+  "themes": [
+    { "id": "floris_day_caco3", "label": "Floris Day CaCO3", "authors": [ "patrickgold", "caco3" ], "isNight": false },
+    { "id": "floris_night_caco3", "label": "Floris Night CaCO3", "authors": [ "patrickgold", "caco3" ], "isNight": true }
+  ]
+}
