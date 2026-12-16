@@ -1,8 +1,26 @@
 [
   [
-    { "code":  -35, "label": "⛶", "type": "character" },
-    { "code":  -31, "label": "⧉", "type": "character" },
-    { "code":  -33, "label": "📋", "type": "character" },
+    { "$": "variation_selector",
+      "default":  { "code": -35, "label": "⛶", "type": "character" },
+      "normal":   { "code": -35, "label": "clipboard_select_all", "type": "system_gui" },
+      "email":    { "code": -35, "label": "clipboard_select_all", "type": "system_gui" },
+      "uri":      { "code": -35, "label": "clipboard_select_all", "type": "system_gui" },
+      "password": { "code": -35, "label": "clipboard_select_all", "type": "system_gui" }
+    },
+    { "$": "variation_selector",
+      "default":  { "code": -31, "label": "⧉", "type": "character" },
+      "normal":   { "code": -31, "label": "clipboard_copy", "type": "system_gui" },
+      "email":    { "code": -31, "label": "clipboard_copy", "type": "system_gui" },
+      "uri":      { "code": -31, "label": "clipboard_copy", "type": "system_gui" },
+      "password": { "code": -31, "label": "clipboard_copy", "type": "system_gui" }
+    },
+    { "$": "variation_selector",
+      "default":  { "code": -33, "label": "📋", "type": "character" },
+      "normal":   { "code": -33, "label": "clipboard_paste", "type": "system_gui" },
+      "email":    { "code": -33, "label": "clipboard_paste", "type": "system_gui" },
+      "uri":      { "code": -33, "label": "clipboard_paste", "type": "system_gui" },
+      "password": { "code": -33, "label": "clipboard_paste", "type": "system_gui" }
+    },
     { "code":   64, "label": "@" },
     { "code":   35, "label": "#" },
     { "code":   45, "label": "-", "popup": {

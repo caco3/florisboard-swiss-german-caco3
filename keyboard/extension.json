@@ -2,7 +2,7 @@
   "$": "ime.extension.keyboard",
   "meta": {
     "id": "io.github.caco3.swiss_german",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "title": "Swiss German CaCO3",
     "description": "Swiss German QWERTZ layout, symbols layout, popups and currency set by CaCO3.",
     "maintainers": [ "caco3" ],
