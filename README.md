@@ -4,6 +4,14 @@ A Swiss German QWERTZ keyboard layout and matching themes for the official
 [FlorisBoard](https://github.com/florisboard/florisboard) app (0.5.x). No custom
 build of the app is needed: both are importable extensions (`.flex`).
 
+## Screenshots
+
+| Letters (Floris Day CaCO3) | Letters (Floris Night CaCO3) |
+|---|---|
+| ![Letters, day theme](screenshots/letters_day.png) | ![Letters, night theme](screenshots/letters_night.png) |
+| **Symbols** | **Long-press `a`: Select all + accents** |
+| ![Symbols page](screenshots/symbols_day.png) | ![Long-press on a](screenshots/longpress_a.png) |
+
 ## What's included
 
 **Keyboard** (`swiss_german_caco3.flex`)
